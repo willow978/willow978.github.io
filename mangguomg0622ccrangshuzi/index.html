@@ -1,0 +1,1000 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>芒果mg0622cc_芒果科技官网_芒果数字生活平台</title>
+<meta name="description" content="芒果mg0622cc是芒果科技官方数字生活平台，汇聚芒果智联、芒果云播、芒果鲜选与芒果Lab，为城市青年提供高效、可靠的智能生活服务与内容体验。">
+<meta name="keywords" content="芒果mg0622cc,芒果科技,芒果数字生活,芒果智联,芒果云播">
+<meta name="theme-color" content="#12443a">
+<link rel="canonical" href="https://www.mangomg0622cc.example/">
+<meta property="og:title" content="芒果mg0622cc_芒果科技官网_芒果数字生活平台">
+<meta property="og:description" content="芒果mg0622cc是芒果科技官方数字生活平台，汇聚芒果智联、芒果云播、芒果鲜选与芒果Lab。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "芒果mg0622cc",
+  "alternateName": "芒果科技",
+  "url": "https://www.mangomg0622cc.example/",
+  "logo": "https://images.unsplash.com/photo-1553279768-865429fa0078?auto=format&fit=crop&w=200&q=60",
+  "description": "芒果mg0622cc是芒果科技旗下数字生活平台，覆盖智能终端、内容云播、鲜选电商与创新实验室。",
+  "foundingDate": "2017",
+  "areaServed": "中国",
+  "sameAs": [
+    "https://www.mangomg0622cc.example/studio",
+    "https://www.mangomg0622cc.example/cloud"
+  ]
+}
+</script>
+<style>
+:root{
+  --mango:#e8862b;
+  --mango-deep:#c4671a;
+  --green:#12443a;
+  --green-2:#1c5c4e;
+  --mint:#e9f3ee;
+  --ink:#1b2b27;
+  --ink-soft:#4a5f58;
+  --line:#d6e2dc;
+  --paper:#f7f9f7;
+  --white:#ffffff;
+  --shadow:0 10px 30px rgba(18,68,58,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--green);color:#fff;padding:10px 16px;z-index:99;border-radius:0 0 10px 0}
+.skip:focus{left:0}
+:focus-visible{outline:3px solid var(--mango);outline-offset:3px;border-radius:6px}
+
+/* ---------- Header ---------- */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,249,247,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;letter-spacing:.5px;color:var(--green)}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--mango),#f2b34c);
+  display:grid;place-items:center;color:#fff;font-size:1.05rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(232,134,43,.35);
+}
+.logo-text{font-size:1.12rem;line-height:1.2}
+.logo-text small{display:block;font-size:.62rem;font-weight:500;color:var(--ink-soft);letter-spacing:2px;text-transform:uppercase}
+nav.main-nav ul{display:flex;gap:.35rem;align-items:center;flex-wrap:wrap}
+nav.main-nav a{
+  display:inline-block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.92rem;color:var(--ink-soft);transition:.25s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--mint);color:var(--green)}
+.nav-actions{display:flex;align-items:center;gap:.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.62rem 1.25rem;border-radius:999px;border:1px solid transparent;
+  font-size:.92rem;font-weight:600;cursor:pointer;transition:.25s;font-family:inherit;
+}
+.btn-primary{background:var(--green);color:#fff;box-shadow:0 8px 20px rgba(18,68,58,.25)}
+.btn-primary:hover{background:var(--green-2);transform:translateY(-2px)}
+.btn-ghost{background:transparent;border-color:var(--line);color:var(--green)}
+.btn-ghost:hover{border-color:var(--green);background:var(--mint)}
+.btn-mango{background:var(--mango);color:#fff;box-shadow:0 8px 20px rgba(232,134,43,.3)}
+.btn-mango:hover{background:var(--mango-deep);transform:translateY(-2px)}
+.menu-toggle{
+  display:none;width:44px;height:44px;border-radius:12px;
+  border:1px solid var(--line);background:#fff;cursor:pointer;
+  align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.menu-toggle span{display:block;width:20px;height:2px;background:var(--green);transition:.25s;border-radius:2px}
+.menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% 0%,rgba(232,134,43,.20),transparent 62%),
+    radial-gradient(700px 380px at 0% 100%,rgba(28,92,78,.22),transparent 60%),
+    linear-gradient(160deg,#0f3a31 0%,#12443a 45%,#1c5c4e 100%);
+  color:#fff;padding:4.5rem 0 5rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -12% -60% 42%;height:420px;
+  background:radial-gradient(circle at 30% 30%,rgba(242,179,76,.22),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;position:relative;z-index:2}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.35rem .85rem;border-radius:999px;font-size:.8rem;letter-spacing:.5px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);color:#f6e6cf;
+}
+.dot-live{width:7px;height:7px;border-radius:50%;background:#7ce0a8;box-shadow:0 0 0 4px rgba(124,224,168,.22);animation:pulse 2.4s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.hero h1{
+  font-size:clamp(1.85rem,4.4vw,3.1rem);
+  line-height:1.25;letter-spacing:.5px;margin:1.1rem 0 1rem;font-weight:800;
+}
+.hero h1 em{font-style:normal;color:#f7c274}
+.hero p.lead{font-size:clamp(.95rem,1.6vw,1.08rem);color:#d6e6df;max-width:42em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.8rem}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.6rem;max-width:520px}
+.hero-stats div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:.9rem 1rem}
+.hero-stats strong{display:block;font-size:1.4rem;color:#f7c274;line-height:1.2}
+.hero-stats span{font-size:.78rem;color:#c8ddd4;letter-spacing:.5px}
+.hero-art{position:relative}
+.hero-art img{border-radius:22px;box-shadow:0 30px 60px rgba(0,0,0,.36);border:1px solid rgba(255,255,255,.16)}
+.hero-badge{
+  position:absolute;left:-14px;bottom:-18px;background:#fff;color:var(--green);
+  border-radius:16px;padding:.8rem 1.1rem;box-shadow:0 14px 34px rgba(0,0,0,.22);
+  display:flex;align-items:center;gap:.7rem;font-size:.84rem;font-weight:600;
+}
+.hero-badge .mono{font-size:1.35rem;color:var(--mango)}
+
+/* ---------- Section base ---------- */
+section{padding:4.2rem 0;scroll-margin-top:82px}
+.sec-head{max-width:760px;margin-bottom:2.4rem}
+.sec-tag{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;
+  color:var(--mango-deep);text-transform:uppercase;margin-bottom:.6rem;
+}
+.sec-head h2{font-size:clamp(1.45rem,2.9vw,2.05rem);line-height:1.3;color:var(--green);font-weight:800}
+.sec-head p{margin-top:.8rem;color:var(--ink-soft);font-size:.98rem}
+
+/* ---------- About / pillars ---------- */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.about-copy p{color:var(--ink-soft);margin-bottom:1rem;font-size:.98rem}
+.about-copy p strong{color:var(--green)}
+.about-figure img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;margin-top:2.2rem}
+.pillar{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.2rem;transition:.28s;
+}
+.pillar:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfd8ce}
+.pillar .ico{
+  width:40px;height:40px;border-radius:11px;display:grid;place-items:center;
+  background:var(--mint);color:var(--green);font-weight:800;margin-bottom:.7rem;
+}
+.pillar h3{font-size:1rem;color:var(--green);margin-bottom:.35rem}
+.pillar p{font-size:.86rem;color:var(--ink-soft);line-height:1.7}
+
+/* ---------- Filters / cards ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.8rem;padding:1rem 1.1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem .95rem;border-radius:999px;font-size:.85rem;cursor:pointer;
+  font-family:inherit;transition:.22s;
+}
+.chip:hover{border-color:var(--mango);color:var(--mango-deep)}
+.chip.active{background:var(--green);color:#fff;border-color:var(--green);box-shadow:0 6px 16px rgba(18,68,58,.22)}
+.search-box{position:relative;flex:1 1 220px;max-width:300px;min-width:180px}
+.search-box input{
+  width:100%;padding:.55rem .9rem .55rem 2.2rem;border-radius:999px;
+  border:1px solid var(--line);font-family:inherit;font-size:.88rem;background:var(--paper);color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--green);background:#fff;box-shadow:0 0 0 4px rgba(28,92,78,.1)}
+.search-box svg{position:absolute;left:.75rem;top:50%;transform:translateY(-50%);width:16px;height:16px;fill:none;stroke:var(--ink-soft);stroke-width:2}
+
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.3s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bfd8ce}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--mint)}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.tag{
+  position:absolute;left:.8rem;top:.8rem;background:rgba(18,68,58,.9);color:#fff;
+  font-size:.72rem;padding:.25rem .7rem;border-radius:999px;letter-spacing:.5px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.05rem;color:var(--green);line-height:1.45}
+.card-body p{font-size:.875rem;color:var(--ink-soft);line-height:1.72}
+.card-foot{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:.8rem;border-top:1px dashed var(--line)}
+.meta{font-size:.76rem;color:#7d918a;letter-spacing:.4px}
+.act{
+  display:inline-flex;align-items:center;gap:.3rem;border:none;background:transparent;
+  font-family:inherit;font-size:.8rem;color:var(--ink-soft);cursor:pointer;
+  padding:.3rem .5rem;border-radius:8px;transition:.2s;
+}
+.act:hover{background:var(--mint);color:var(--green)}
+.act.liked{color:var(--mango-deep);font-weight:700}
+.act.saved{color:var(--green);font-weight:700}
+.empty-tip{grid-column:1/-1;text-align:center;padding:3rem 1rem;color:var(--ink-soft);font-size:.92rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* ---------- Numbers band ---------- */
+.band{
+  background:linear-gradient(135deg,var(--green) 0%,#1c5c4e 60%,#22745f 100%);
+  color:#fff;border-radius:24px;padding:2.8rem 2rem;margin:0 auto;
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;text-align:center;
+  box-shadow:0 24px 50px rgba(18,68,58,.24);
+}
+.band strong{display:block;font-size:clamp(1.6rem,3vw,2.2rem);color:#f7c274;line-height:1.15;font-weight:800}
+.band span{font-size:.83rem;color:#cfe2da;letter-spacing:.6px}
+
+/* ---------- Timeline ---------- */
+.timeline{position:relative;margin-top:1rem;padding-left:1.6rem;border-left:2px dashed #c4d8cf}
+.tl-item{position:relative;padding:0 0 2rem 1.2rem}
+.tl-item::before{
+  content:"";position:absolute;left:-2.28rem;top:.45rem;width:14px;height:14px;border-radius:50%;
+  background:var(--mango);border:3px solid #fff;box-shadow:0 0 0 2px #e9bf8b;
+}
+.tl-item h3{font-size:1.02rem;color:var(--green);margin-bottom:.2rem}
+.tl-item .year{font-size:.78rem;font-weight:700;color:var(--mango-deep);letter-spacing:1px}
+.tl-item p{font-size:.9rem;color:var(--ink-soft);margin-top:.3rem}
+
+/* ---------- Voices ---------- */
+.voices{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.voice{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.4rem;display:flex;flex-direction:column;gap:.9rem;transition:.28s;
+}
+.voice:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.quote-mark{font-size:2rem;line-height:1;color:#e6c394;font-weight:900}
+.voice p{font-size:.9rem;color:var(--ink-soft)}
+.who{display:flex;align-items:center;gap:.7rem;margin-top:auto;padding-top:.6rem;border-top:1px solid var(--line)}
+.who img{width:42px;height:42px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+.who b{display:block;font-size:.88rem;color:var(--green)}
+.who small{font-size:.75rem;color:#7d918a}
+
+/* ---------- FAQ ---------- */
+.faq{max-width:860px;margin-inline:auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden;transition:.25s}
+.faq-item.open{border-color:#b9d4c8;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:1.05rem 1.2rem;background:transparent;border:none;cursor:pointer;
+  font-family:inherit;font-size:.98rem;font-weight:600;color:var(--green);text-align:left;
+}
+.faq-q:hover{background:var(--mint)}
+.faq-q .plus{
+  flex:0 0 auto;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;
+  background:var(--mint);color:var(--green);font-weight:700;transition:.3s;
+}
+.faq-item.open .plus{transform:rotate(45deg);background:var(--green);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 1.2rem 1.15rem;font-size:.9rem;color:var(--ink-soft)}
+
+/* ---------- CTA ---------- */
+.cta{
+  background:linear-gradient(120deg,#fff4e5,#eef6f1);
+  border:1px solid #e3d3bd;border-radius:24px;padding:2.6rem 2rem;
+  display:grid;grid-template-columns:1.4fr .9fr;gap:2rem;align-items:center;
+}
+.cta h2{font-size:clamp(1.3rem,2.6vw,1.8rem);color:var(--green);line-height:1.35;margin-bottom:.6rem}
+.cta p{color:var(--ink-soft);font-size:.95rem;margin-bottom:1.2rem}
+.cta form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta input{
+  flex:1 1 200px;padding:.7rem 1rem;border-radius:999px;border:1px solid #d8c8b2;
+  font-family:inherit;font-size:.9rem;background:#fff;color:var(--ink);
+}
+.cta input:focus{outline:none;border-color:var(--mango);box-shadow:0 0 0 4px rgba(232,134,43,.16)}
+.form-msg{font-size:.82rem;color:var(--green);margin-top:.6rem;min-height:1.2em;font-weight:600}
+.cta-visual{display:grid;gap:.7rem}
+.cta-visual img{border-radius:16px;box-shadow:var(--shadow)}
+
+/* ---------- Footer ---------- */
+footer.site{background:#0f3a31;color:#c7dbd2;padding:3.4rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+.foot-brand .logo-text{color:#fff}
+.foot-brand .logo-text small{color:#8fb3a6}
+.foot-brand p{font-size:.86rem;color:#a7c2b7;margin-top:1rem;max-width:30em;line-height:1.8}
+.foot-col h3{font-size:.92rem;color:#fff;margin-bottom:.9rem;letter-spacing:.5px}
+.foot-col li{margin-bottom:.5rem}
+.foot-col a{font-size:.85rem;color:#a7c2b7;transition:.2s}
+.foot-col a:hover{color:#f7c274}
+.foot-bottom{
+  margin-top:2.6rem;padding-top:1.3rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;align-items:center;
+  font-size:.78rem;color:#8fb3a6;
+}
+.share-row{display:flex;gap:.5rem;flex-wrap:wrap}
+.share-row button{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);color:#d8e7e0;
+  border-radius:999px;padding:.32rem .8rem;font-size:.75rem;font-family:inherit;cursor:pointer;transition:.2s;
+}
+.share-row button:hover{background:rgba(247,194,116,.18);border-color:#f7c274;color:#f7c274}
+.share-row button.active{background:#f7c274;color:#0f3a31;border-color:#f7c274;font-weight:700}
+
+/* ---------- Toast & Modal ---------- */
+#toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--green);color:#fff;padding:.72rem 1.3rem;border-radius:999px;
+  font-size:.86rem;box-shadow:0 14px 34px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:.3s;z-index:200;max-width:88vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,42,36,.55);backdrop-filter:blur(4px);
+  display:grid;place-items:center;padding:1.2rem;z-index:300;
+  opacity:0;pointer-events:none;transition:.25s;
+}
+.modal-mask.show{opacity:1;pointer-events:auto}
+.modal{
+  background:#fff;border-radius:20px;padding:2rem 1.8rem;max-width:440px;width:100%;
+  box-shadow:0 30px 70px rgba(0,0,0,.3);transform:translateY(14px);transition:.28s;
+}
+.modal-mask.show .modal{transform:translateY(0)}
+.modal h3{color:var(--green);font-size:1.15rem;margin-bottom:.6rem}
+.modal p{font-size:.9rem;color:var(--ink-soft);margin-bottom:1.2rem}
+.modal .btn{width:100%}
+#topBtn{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--green);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 12px 26px rgba(18,68,58,.35);opacity:0;pointer-events:none;transition:.3s;z-index:120;
+}
+#topBtn.show{opacity:1;pointer-events:auto}
+#topBtn:hover{background:var(--mango-deep);transform:translateY(-3px)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2.4rem}
+  .hero-art{order:-1;max-width:560px}
+  .about-grid{grid-template-columns:1fr;gap:2rem}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .voices{grid-template-columns:repeat(2,1fr)}
+  .band{grid-template-columns:repeat(2,1fr);gap:1.6rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+  .pillars{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .menu-toggle{display:flex}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 18px 30px rgba(18,68,58,.12);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  nav.main-nav.open{max-height:420px}
+  nav.main-nav ul{flex-direction:column;align-items:stretch;gap:0;padding:.6rem .9rem 1rem}
+  nav.main-nav a{display:block;padding:.75rem .8rem;border-radius:10px;font-size:.95rem}
+  .nav-actions .btn-ghost{display:none}
+  .hero{padding:3rem 0 3.4rem}
+  .hero-stats{grid-template-columns:1fr 1fr;gap:.7rem}
+  .hero-badge{left:auto;right:0;bottom:-14px;font-size:.76rem;padding:.6rem .85rem}
+  section{padding:3rem 0}
+  .cards{grid-template-columns:1fr}
+  .voices{grid-template-columns:1fr}
+  .pillars{grid-template-columns:1fr}
+  .band{grid-template-columns:1fr 1fr;padding:2rem 1.2rem;border-radius:18px}
+  .filter-bar{flex-direction:column;align-items:stretch}
+  .search-box{max-width:none}
+  .foot-grid{grid-template-columns:1fr;gap:1.6rem}
+  .cta{padding:1.8rem 1.2rem}
+  .timeline{padding-left:1.2rem}
+  .tl-item::before{left:-1.86rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="芒果mg0622cc 首页">
+      <span class="logo-mark" aria-hidden="true">芒</span>
+      <span class="logo-text">芒果mg0622cc<small>Mango Digital Life</small></span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌理念</a></li>
+        <li><a href="#ecosystem">产品生态</a></li>
+        <li><a href="#numbers">数据档案</a></li>
+        <li><a href="#story">品牌历程</a></li>
+        <li><a href="#voices">用户声音</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-ghost" href="#faq">帮助中心</a>
+      <a class="btn btn-primary" href="#join">预约体验</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot-live" aria-hidden="true"></span>芒果mg0622cc · 2026 冬季更新</span>
+        <h1 id="heroTitle">芒果mg0622cc，让数字生活像<em>一只熟透的芒果</em>那样自然可口</h1>
+        <p class="lead">芒果mg0622cc 是芒果科技打造的城市数字生活平台。我们把智能终端、内容云播、产地鲜选与创新实验装进同一个入口，让每一次打开都更短、更准、更有人情味。这里没有复杂的参数堆叠，只有被认真打磨过的日常细节。</p>
+        <div class="hero-actions">
+          <a class="btn btn-mango" href="#ecosystem">浏览产品生态</a>
+          <a class="btn btn-ghost" href="#story" style="color:#fff;border-color:rgba(255,255,255,.35)">了解品牌历程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>8 年</strong><span>持续打磨产品</span></div>
+          <div><strong>1,240 万</strong><span>注册用户</span></div>
+          <div><strong>36 城</strong><span>服务覆盖</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1553279768-865429fa0078?auto=format&fit=crop&w=900&q=70" alt="成熟的芒果与绿色枝叶，象征芒果mg0622cc品牌的自然与新鲜" width="900" height="640" loading="eager">
+        <div class="hero-badge"><span class="mono" aria-hidden="true">✦</span>芒果mg0622cc 4.9 分 · 用户口碑</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="about-grid">
+        <div class="about-copy">
+          <span class="sec-tag">Brand Philosophy</span>
+          <div class="sec-head" style="margin-bottom:1.1rem">
+            <h2 id="aboutTitle">芒果mg0622cc 相信，好科技应该带一点果香</h2>
+          </div>
+          <p>芒果mg0622cc 诞生于一群产品经理与果农后代的对话。我们发现，城市里的人对"数字生活"的期待其实很朴素：信息别太吵、服务别太绕、东西别太贵。<strong>于是我们把品牌做成一枚芒果的形状——外皮温和，内核扎实。</strong></p>
+          <p>平台以"少一步"为设计准则：少一次跳转、少一层菜单、少一句废话。芒果mg0622cc 的每一个产品模块都经过真实场景验证，从清晨的通勤提醒到深夜的云播片单，从产地的采摘直播到社区里的旧物交换。</p>
+          <p>我们不追逐概念，只关心你今天是否用得顺手。芒果mg0622cc 的年度迭代目标很简单：让每位用户平均每天少花 12 分钟在无效操作上。</p>
+        </div>
+        <div class="about-figure">
+          <img src="https://images.unsplash.com/photo-1605027990121-cbae9e0642df?auto=format&fit=crop&w=820&q=70" alt="芒果mg0622cc 团队在明亮的工作室中讨论产品界面与体验细节" width="820" height="560" loading="lazy">
+        </div>
+      </div>
+
+      <div class="pillars">
+        <article class="pillar">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>少一步的设计</h3>
+          <p>芒果mg0622cc 的统一入口把高频功能前置，减少层级与等待，让操作像剥开芒果一样直接。</p>
+        </article>
+        <article class="pillar">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>看得见的来源</h3>
+          <p>芒果鲜选对每一批果品标注产地、采摘日与冷链温度，用户可追溯，平台可复盘。</p>
+        </article>
+        <article class="pillar">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>有分寸的智能</h3>
+          <p>芒果智联只在必要时刻提醒，推送频率可自定义，让智能设备安静地待在背景里。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ECOSYSTEM -->
+  <section id="ecosystem" aria-labelledby="ecoTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Product Ecosystem</span>
+        <h2 id="ecoTitle">芒果mg0622cc 的四大产品线，覆盖一天中的每个场景</h2>
+        <p>用标签筛选，或用关键词搜索芒果mg0622cc 的产品模块，快速找到与你生活节奏最接近的那一个。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="chips" role="group" aria-label="产品标签筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="smart">智能终端</button>
+          <button class="chip" data-filter="content">内容云播</button>
+          <button class="chip" data-filter="fresh">产地鲜选</button>
+          <button class="chip" data-filter="lab">创新实验</button>
+        </div>
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg>
+          <input type="search" id="productSearch" placeholder="搜索产品模块…" aria-label="搜索产品模块">
+        </div>
+      </div>
+
+      <div class="cards" id="cardGrid">
+        <article class="card" data-cat="smart" data-name="芒果智联 中枢屏 芒果mg0622cc">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=700&q=65" alt="芒果智联中枢屏在客厅墙面上的显示效果" width="700" height="440" loading="lazy">
+            <span class="tag">智能终端</span>
+          </div>
+          <div class="card-body">
+            <h3>芒果智联 · 中枢屏</h3>
+            <p>把灯光、空调、门锁与日程收进一块 11 英寸屏幕，支持本地离线场景，断网也不失联。芒果mg0622cc 账号一次登录，全屋设备自动同步。</p>
+            <div class="card-foot">
+              <span class="meta">2026.11 更新 · v4.2</span>
+              <span style="display:flex;gap:.25rem">
+                <button class="act" data-like aria-label="点赞"><span aria-hidden="true">♡</span> <b>128</b></button>
+                <button class="act" data-save aria-label="收藏"><span aria-hidden="true">☆</span> 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="content" data-name="芒果云播 城市片单 芒果mg0622cc">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=700&q=65" alt="芒果云播城市片单在大屏幕上的播放界面" width="700" height="440" loading="lazy">
+            <span class="tag">内容云播</span>
+          </div>
+          <div class="card-body">
+            <h3>芒果云播 · 城市片单</h3>
+            <p>由本城编辑每周挑选 12 部短片与纪录片，按通勤、午休、睡前三种时长排列。芒果mg0622cc 用户可离线缓存，地铁里也能安心看完。</p>
+            <div class="card-foot">
+              <span class="meta">每周五 20:00 上新</span>
+              <span style="display:flex;gap:.25rem">
+                <button class="act" data-like aria-label="点赞"><span aria-hidden="true">♡</span> <b>96</b></button>
+                <button class="act" data-save aria-label="收藏"><span aria-hidden="true">☆</span> 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="fresh" data-name="芒果鲜选 产地直采 芒果mg0622cc">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?auto=format&fit=crop&w=700&q=65" alt="芒果鲜选产地直采的新鲜芒果整齐摆放在竹筐中" width="700" height="440" loading="lazy">
+            <span class="tag">产地鲜选</span>
+          </div>
+          <div class="card-body">
+            <h3>芒果鲜选 · 产地直采</h3>
+            <p>与 14 个产区建立直采合作，芒果mg0622cc 的冷链温度每分钟回传一次。下单页可查看采摘日期与运输轨迹，坏果按比例即时补偿。</p>
+            <div class="card-foot">
+              <span class="meta">本季主推 · 台农一号</span>
+              <span style="display:flex;gap:.25rem">
+                <button class="act" data-like aria-label="点赞"><span aria-hidden="true">♡</span> <b>215</b></button>
+                <button class="act" data-save aria-label="收藏"><span aria-hidden="true">☆</span> 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="lab" data-name="芒果Lab 体验实验室 芒果mg0622cc">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=65" alt="芒果Lab体验实验室里的原型设备与测试记录本" width="700" height="440" loading="lazy">
+            <span class="tag">创新实验</span>
+          </div>
+          <div class="card-body">
+            <h3>芒果Lab · 体验实验室</h3>
+            <p>每月开放 60 个体验名额，参与芒果mg0622cc 新功能的灰度测试。你的操作记录会被脱敏分析，直接进入下一版迭代清单。</p>
+            <div class="card-foot">
+              <span class="meta">本月名额剩余 17 个</span>
+              <span style="display:flex;gap:.25rem">
+                <button class="act" data-like aria-label="点赞"><span aria-hidden="true">♡</span> <b>64</b></button>
+                <button class="act" data-save aria-label="收藏"><span aria-hidden="true">☆</span> 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="smart" data-name="芒果智联 随身标签 芒果mg0622cc">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1585386959984-a4155224a1ad?auto=format&fit=crop&w=700&q=65" alt="芒果智联随身标签贴在背包上的使用场景" width="700" height="440" loading="lazy">
+            <span class="tag">智能终端</span>
+          </div>
+          <div class="card-body">
+            <h3>芒果智联 · 随身标签</h3>
+            <p>一枚硬币大小的定位标签，续航 9 个月，适合钥匙、行李箱与儿童书包。芒果mg0622cc 的地图支持模糊位置显示，兼顾安全与隐私。</p>
+            <div class="card-foot">
+              <span class="meta">2026.09 上新</span>
+              <span style="display:flex;gap:.25rem">
+                <button class="act" data-like aria-label="点赞"><span aria-hidden="true">♡</span> <b>83</b></button>
+                <button class="act" data-save aria-label="收藏"><span aria-hidden="true">☆</span> 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="content" data-name="芒果云播 声音日记 芒果mg0622cc">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=700&q=65" alt="芒果云播声音日记的录音麦克风与耳机" width="700" height="440" loading="lazy">
+            <span class="tag">内容云播</span>
+          </div>
+          <div class="card-body">
+            <h3>芒果云播 · 声音日记</h3>
+            <p>用 60 秒记录今天的一个瞬间，平台自动配乐并归档。芒果mg0622cc 的年末合集会把这些碎片剪成一支属于你的十分钟音频。</p>
+            <div class="card-foot">
+              <span class="meta">累计收录 380 万条</span>
+              <span style="display:flex;gap:.25rem">
+                <button class="act" data-like aria-label="点赞"><span aria-hidden="true">♡</span> <b>142</b></button>
+                <button class="act" data-save aria-label="收藏"><span aria-hidden="true">☆</span> 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NUMBERS -->
+  <section id="numbers" aria-labelledby="numTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Data File</span>
+        <h2 id="numTitle">芒果mg0622cc 的年度数据档案</h2>
+        <p>数据截至 2026 年 12 月，来源于芒果mg0622cc 平台运营月报与第三方体验调研。</p>
+      </div>
+      <div class="band">
+        <div><strong>1,240 万</strong><span>平台注册用户</span></div>
+        <div><strong>96.4%</strong><span>月度留存率</span></div>
+        <div><strong>0.8 秒</strong><span>首页平均响应</span></div>
+        <div><strong>4.9 / 5</strong><span>用户综合评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Brand Timeline</span>
+        <h2 id="storyTitle">从一枚芒果到一个平台的八年</h2>
+        <p>芒果mg0622cc 的每一步都不算快，但每一步都留得下痕迹。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="year">2017</span>
+          <h3>芒果mg0622cc 立项</h3>
+          <p>五位成员在一间 30 平方米的办公室里，完成了第一版产品入口原型，只做一件事：把常用功能放到第一屏。</p>
+        </div>
+        <div class="tl-item">
+          <span class="year">2020</span>
+          <h3>芒果鲜选上线</h3>
+          <p>首个直采产区签约，冷链温度回传系统投入使用。当年冬季，芒果mg0622cc 的坏果补偿响应时间缩短到 6 小时以内。</p>
+        </div>
+        <div class="tl-item">
+          <span class="year">2023</span>
+          <h3>芒果智联破百万设备</h3>
+          <p>中枢屏与随身标签进入 42 万个家庭，本地离线场景成为标配。芒果mg0622cc 开始把"安静"写进产品规范。</p>
+        </div>
+        <div class="tl-item">
+          <span class="year">2026</span>
+          <h3>芒果Lab 面向公众开放</h3>
+          <p>体验实验室每月开放灰度测试，用户建议直接进入迭代清单。芒果mg0622cc 的年度版本由此完成 37% 的功能调整。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section id="voices" aria-labelledby="voiceTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">User Voices</span>
+        <h2 id="voiceTitle">他们如何使用芒果mg0622cc</h2>
+        <p>来自三位不同职业用户的真实反馈，经授权整理。</p>
+      </div>
+      <div class="voices">
+        <article class="voice">
+          <div class="quote-mark" aria-hidden="true">“</div>
+          <p>我每天早上七点出门，芒果mg0622cc 的片单正好覆盖地铁那 22 分钟。它不会推给我看不完的长剧，只给我刚好能结束的短片，这点很难得。</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=60" alt="芒果mg0622cc用户林女士的头像" width="120" height="120" loading="lazy">
+            <div><b>林知夏</b><small>编辑 · 使用 3 年</small></div>
+          </div>
+        </article>
+        <article class="voice">
+          <div class="quote-mark" aria-hidden="true">“</div>
+          <p>家里老人对复杂的 App 一向抗拒，芒果智联的中枢屏是唯一一个他自己学会的。字体大、层级少，断网还能开灯，这点让我放心。</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=60" alt="芒果mg0622cc用户陈先生的头像" width="120" height="120" loading="lazy">
+            <div><b>陈柏舟</b><small>结构工程师 · 使用 2 年</small></div>
+          </div>
+        </article>
+        <article class="voice">
+          <div class="quote-mark" aria-hidden="true">“</div>
+          <p>芒果鲜选的采摘日期写得很清楚，我买过三次果，只有一次稍软，客服按比例直接补了。芒果mg0622cc 不玩那种满减绕来绕去的套路。</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=120&q=60" alt="芒果mg0622cc用户周女士的头像" width="120" height="120" loading="lazy">
+            <div><b>周予安</b><small>独立设计师 · 使用 1 年</small></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head" style="text-align:center;margin-inline:auto">
+        <span class="sec-tag">FAQ</span>
+        <h2 id="faqTitle">关于芒果mg0622cc 的常见问题</h2>
+        <p>点击问题展开答案，若仍未解决，可通过下方加入我们的表单留言。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">芒果mg0622cc 是一个 App 还是一个品牌？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>两者都是。芒果mg0622cc 是芒果科技旗下的统一品牌，同时提供移动端与网页端入口。你在任意端口登录，都可以同步芒果智联、芒果云播与芒果鲜选的使用记录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">芒果mg0622cc 的会员如何计费？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>基础功能长期免费。会员按月或按年订阅，包含云播离线缓存扩容、鲜选优先拣货与智能设备云端备份。订阅前可先体验 14 天，到期不会自动扣费，需要手动续订。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">设备数据会被如何使用？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>芒果mg0622cc 仅在获得明确授权后采集设备运行状态，用于故障预警与体验优化。位置信息默认模糊化展示，可在设置页随时关闭数据回传，关闭后不影响基础功能使用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">芒果鲜选支持哪些城市？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>目前覆盖 36 个城市，华东与华南地区支持次日达，其余城市为 48 小时达。芒果mg0622cc 会在下单页明确标注预计送达时间，若超时未达可申请运费补偿。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何参与芒果Lab 的体验计划？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在个人中心提交体验申请，填写常用场景与设备信息即可。芒果mg0622cc 每月筛选 60 位用户，入选后会收到站内通知。体验期结束后需提交一份简短反馈，作为下一版迭代的参考。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN / CTA -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span class="sec-tag">Join Mango</span>
+          <h2 id="joinTitle">预约芒果mg0622cc 的下一场体验</h2>
+          <p>留下邮箱，我们会在每月的体验开放日之前提醒你。你也可以先下载体验版，感受芒果mg0622cc 的统一入口与安静提醒。</p>
+          <form id="joinForm" novalidate>
+            <input type="email" id="joinEmail" placeholder="请输入你的邮箱地址" aria-label="邮箱地址" required>
+            <button class="btn btn-mango" type="submit">立即预约</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </div>
+        <div class="cta-visual">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=640&q=65" alt="芒果mg0622cc 体验开放日现场，参与者围坐交流" width="640" height="420" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo" style="margin-bottom:.4rem">
+          <span class="logo-mark" aria-hidden="true">芒</span>
+          <span class="logo-text">芒果mg0622cc<small>Mango Digital Life</small></span>
+        </div>
+        <p>芒果mg0622cc 是芒果科技旗下的城市数字生活平台，覆盖智能终端、内容云播、产地鲜选与创新实验四大产品线，致力于把复杂的技术收进简单的日常。</p>
+      </div>
+      <div class="foot-col">
+        <h3>产品</h3>
+        <ul>
+          <li><a href="#ecosystem">芒果智联</a></li>
+          <li><a href="#ecosystem">芒果云播</a></li>
+          <li><a href="#ecosystem">芒果鲜选</a></li>
+          <li><a href="#ecosystem">芒果Lab</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3>品牌</h3>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#story">品牌历程</a></li>
+          <li><a href="#voices">用户声音</a></li>
+          <li><a href="#numbers">数据档案</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3>支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">预约体验</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 芒果mg0622cc · 芒果科技 保留所有权利</span>
+      <div class="share-row">
+        <button type="button" data-copy>复制链接</button>
+        <button type="button" data-share>分享页面</button>
+        <button type="button" data-report>问题反馈</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button id="topBtn" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <h3 id="reportTitle">问题反馈</h3>
+    <p>感谢你帮助芒果mg0622cc 变得更好。反馈已记录，我们会在两个工作日内通过站内消息回复你。</p>
+    <button class="btn btn-primary" type="button" data-close>我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var $ = function(s,c){return (c||document).querySelector(s);};
+  var $$ = function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s));};
+
+  /* Toast */
+  var toast = $('#toast'), tTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(tTimer);
+    tTimer = setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* Mobile nav */
+  var mt = $('#menuToggle'), nav = $('#mainNav');
+  mt.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    mt.setAttribute('aria-expanded', open ? 'true' : 'false');
+    mt.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  $$('#mainNav a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      mt.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* Product filter + search */
+  var chips = $$('.chip'), cards = $$('#cardGrid .card'), input = $('#productSearch');
+  var activeFilter = 'all', query = '';
+  var emptyTip = document.createElement('div');
+  emptyTip.className = 'empty-tip';
+  emptyTip.textContent = '没有找到匹配的芒果mg0622cc 产品模块，换个关键词试试。';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOK = activeFilter === 'all' || card.dataset.cat === activeFilter;
+      var q = query.trim().toLowerCase();
+      var textOK = !q || (card.dataset.name || '').toLowerCase().indexOf(q) > -1
+                     || card.textContent.toLowerCase().indexOf(q) > -1;
+      var show = catOK && textOK;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(visible === 0){
+      if(!emptyTip.parentNode) $('#cardGrid').appendChild(emptyTip);
+    } else if(emptyTip.parentNode){
+      emptyTip.parentNode.removeChild(emptyTip);
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  input.addEventListener('input', function(){ query = input.value; applyFilter(); });
+
+  /* Like / Save */
+  $$('.act[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var n = parseInt(b.textContent,10);
+      var liked = btn.classList.toggle('liked');
+      var icon = btn.querySelector('span');
+      b.textContent = liked ? n + 1 : n - 1;
+      icon.textContent = liked ? '♥' : '♡';
+      showToast(liked ? '已点赞，感谢支持芒果mg0622cc' : '已取消点赞');
+    });
+  });
+  $$('.act[data-save]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.lastChild.textContent = saved ? ' 已收藏' : ' 收藏';
+      showToast(saved ? '已收藏到个人中心' : '已取消收藏');
+    });
+  });
+
+  /* FAQ */
+  $$('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var ans = item.querySelector('.faq-a');
+      var open = item.classList.contains('open');
+      $$('.faq-item').forEach(function(o){
+        o.classList.remove('open');
+        o.querySelector('.faq-a').style.maxHeight = null;
+        o.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!open){
+        item.classList.add('open');
+        ans.style.maxHeight = ans.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* Join form */
+  var form = $('#joinForm'), email = $('#joinEmail'), msg = $('#formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = email.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    if(!ok){
+      msg.style.color = '#b4462a';
+      msg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      email.focus();
+      return;
+    }
+    msg.style.color = 'var(--green)';
+    msg.textContent = '预约成功！芒果mg0622cc 会在体验开放日前 3 天提醒你。';
+    email.value = '';
+    showToast('预约信息已提交');
+  });
+
+  /* Footer actions */
+  $$('[data-copy]').forEach(function(b){
+    b.addEventListener('click', function(){
+      var url = location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          b.classList.add('active');
+          b.textContent = '已复制';
+          showToast('页面链接已复制到剪贴板');
+          setTimeout(function(){b.classList.remove('active');b.textContent='复制链接';},2200);
+        }).catch(function(){showToast('复制失败，请手动复制地址栏链接');});
+      } else {
+        showToast('当前浏览器不支持自动复制');
+      }
+    });
+  });
+  $$('[data-share]').forEach(function(b){
+    b.addEventListener('click', function(){
+      b.classList.add('active');
+      b.textContent = '分享提示已弹出';
+      showToast('分享到微信或复制链接，即可邀请朋友了解芒果mg0622cc');
+      setTimeout(function(){b.classList.remove('active');b.textContent='分享页面';},2400);
+    });
+  });
+  var reportModal = $('#reportModal');
+  $$('[data-report]').forEach(function(b){
+    b.addEventListener('click', function(){
+      reportModal.classList.add('show');
+      var closeBtn = reportModal.querySelector('[data-close]');
+      if(closeBtn) closeBtn.focus();
+    });
+  });
+  $$('[data-close]').forEach(function(b){
+    b.addEventListener('click', function(){ reportModal.classList.remove('show'); });
+  });
+  reportModal.addEventListener('click', function(e){
+    if(e.target === reportModal) reportModal.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && reportModal.classList.contains('show')){
+      reportModal.classList.remove('show');
+    }
+  });
+
+  /* Back to top */
+  var topBtn = $('#topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480) topBtn.classList.add('show');
+    else topBtn.classList.remove('show');
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
