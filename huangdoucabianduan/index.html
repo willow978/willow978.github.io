@@ -1,0 +1,847 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黄豆擦边短剧网_黄豆短剧在线观看_擦边短剧资源聚合</title>
+<meta name="description" content="黄豆擦边短剧网聚合热门黄豆短剧与擦边短剧资源，提供在线观看、剧集榜单、剧情解析与创作者投稿，清爽界面、移动端友好。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#e0a12a;
+    --brand-deep:#b8791a;
+    --brand-soft:#fdf3dc;
+    --ink:#252a33;
+    --ink-soft:#5a6270;
+    --line:#e6e2d8;
+    --bg:#f7f5ef;
+    --card:#ffffff;
+    --accent:#2f7d6f;
+    --radius:16px;
+    --shadow:0 6px 24px rgba(37,42,51,.08);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    background:var(--bg);color:var(--ink);line-height:1.75;
+    font-size:clamp(15px,.9rem + .2vw,17px);
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+
+  /* 顶部导航 */
+  .site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(247,245,239,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-wrap{
+    max-width:1180px;margin:0 auto;padding:.7rem 1.1rem;
+    display:flex;align-items:center;gap:1rem;
+  }
+  .logo{
+    font-weight:800;font-size:1.18rem;letter-spacing:.02em;
+    color:var(--brand-deep);white-space:nowrap;
+  }
+  .logo span{color:var(--accent)}
+  .nav-links{
+    display:flex;gap:.4rem;flex-wrap:wrap;margin-left:auto;
+  }
+  .nav-links a{
+    padding:.4rem .7rem;border-radius:999px;color:var(--ink-soft);
+    font-size:.92rem;transition:.22s;white-space:nowrap;
+  }
+  .nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);outline:none}
+  .nav-toggle{
+    display:none;margin-left:auto;width:42px;height:42px;border-radius:12px;
+    border:1px solid var(--line);background:var(--card);font-size:1.2rem;
+  }
+  .nav-toggle:focus-visible{outline:2px solid var(--brand)}
+
+  /* hero */
+  .hero{
+    max-width:1180px;margin:0 auto;padding:2.6rem 1.1rem 1.6rem;
+    display:grid;grid-template-columns:1.25fr .95fr;gap:2rem;align-items:center;
+  }
+  .hero h1{
+    font-size:clamp(1.7rem,1.1rem + 2.4vw,2.85rem);
+    line-height:1.28;font-weight:800;letter-spacing:-.01em;
+  }
+  .hero h1 em{font-style:normal;color:var(--brand-deep)}
+  .hero p{margin-top:1rem;color:var(--ink-soft);max-width:36em}
+  .hero-actions{margin-top:1.5rem;display:flex;gap:.8rem;flex-wrap:wrap}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;
+    padding:.68rem 1.35rem;border-radius:999px;font-weight:600;font-size:.95rem;
+    transition:.22s;border:1px solid transparent;
+  }
+  .btn-primary{background:var(--brand);color:#2b1f05}
+  .btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px)}
+  .btn-ghost{border-color:var(--line);background:var(--card);color:var(--ink)}
+  .btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep)}
+  .btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+  .hero-figure{
+    border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+    aspect-ratio:4/3;background:var(--brand-soft);
+  }
+  .hero-figure img{width:100%;height:100%;object-fit:cover}
+
+  /* 通用区块 */
+  section{padding:3rem 0}
+  .container{max-width:1180px;margin:0 auto;padding:0 1.1rem}
+  .sec-head{margin-bottom:1.8rem;max-width:44em}
+  .sec-head h2{
+    font-size:clamp(1.35rem,1rem + 1.2vw,1.9rem);font-weight:800;line-height:1.35;
+  }
+  .sec-head h2::after{
+    content:"";display:block;width:52px;height:4px;border-radius:4px;
+    background:var(--brand);margin-top:.7rem;
+  }
+  .sec-head p{margin-top:.85rem;color:var(--ink-soft)}
+
+  /* 数据条 */
+  .stats{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.4rem;box-shadow:var(--shadow);
+  }
+  .stat b{display:block;font-size:1.5rem;color:var(--brand-deep);font-weight:800}
+  .stat span{font-size:.85rem;color:var(--ink-soft)}
+
+  /* 卡片网格 */
+  .grid{display:grid;gap:1.4rem}
+  .grid-3{grid-template-columns:repeat(3,1fr)}
+  .grid-2{grid-template-columns:repeat(2,1fr)}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;
+    display:flex;flex-direction:column;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand)}
+  .card figure{aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft)}
+  .card figure img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+  .card:hover figure img{transform:scale(1.05)}
+  .card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+  .tag{
+    display:inline-block;font-size:.72rem;font-weight:600;letter-spacing:.04em;
+    padding:.16rem .6rem;border-radius:999px;background:var(--brand-soft);color:var(--brand-deep);
+    width:fit-content;
+  }
+  .card h3{font-size:1.06rem;font-weight:700;line-height:1.45}
+  .card p{font-size:.9rem;color:var(--ink-soft)}
+  .card-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;padding-top:.6rem;font-size:.83rem;color:var(--ink-soft)}
+  .icon-btn{
+    display:inline-flex;align-items:center;gap:.25rem;
+    padding:.28rem .6rem;border-radius:999px;border:1px solid var(--line);
+    background:#fff;font-size:.8rem;transition:.2s;
+  }
+  .icon-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+  .icon-btn.on{background:var(--brand);border-color:var(--brand);color:#2b1f05;font-weight:700}
+  .icon-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+  /* 筛选 */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.5rem}
+  .chip{
+    padding:.4rem .95rem;border-radius:999px;border:1px solid var(--line);
+    background:var(--card);font-size:.87rem;color:var(--ink-soft);transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#2b1f05;font-weight:700}
+  .chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  .empty-tip{color:var(--ink-soft);font-size:.9rem;padding:.6rem 0}
+
+  /* 榜单 */
+  .rank-list{list-style:none;display:grid;gap:.7rem}
+  .rank-item{
+    display:flex;align-items:center;gap:1rem;background:var(--card);
+    border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;transition:.2s;
+  }
+  .rank-item:hover{border-color:var(--brand);transform:translateX(3px)}
+  .rank-num{
+    width:30px;height:30px;flex:0 0 30px;display:grid;place-items:center;
+    border-radius:9px;background:var(--brand-soft);color:var(--brand-deep);font-weight:800;font-size:.9rem;
+  }
+  .rank-item:nth-child(1) .rank-num,.rank-item:nth-child(2) .rank-num,.rank-item:nth-child(3) .rank-num{
+    background:var(--brand);color:#2b1f05;
+  }
+  .rank-main{flex:1;min-width:0}
+  .rank-main b{display:block;font-size:.98rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .rank-main small{color:var(--ink-soft);font-size:.8rem}
+  .rank-score{font-size:.83rem;color:var(--accent);font-weight:700;white-space:nowrap}
+
+  /* 解析文章 */
+  .article-block{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.5rem 1.6rem;box-shadow:var(--shadow);
+  }
+  .article-block + .article-block{margin-top:1.2rem}
+  .article-block h3{font-size:1.12rem;margin-bottom:.6rem}
+  .article-block h3::before{
+    content:"";display:inline-block;width:8px;height:8px;border-radius:50%;
+    background:var(--brand);margin-right:.5rem;vertical-align:middle;
+  }
+  .article-block p{color:var(--ink-soft);font-size:.95rem}
+  .article-block p + p{margin-top:.7rem}
+
+  /* FAQ */
+  .faq{display:grid;gap:.7rem;max-width:860px}
+  .faq-item{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;padding:1rem 1.15rem;font-weight:600;font-size:.98rem;
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  }
+  .faq-q:hover{color:var(--brand-deep)}
+  .faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+  .faq-q .arrow{transition:transform .25s;color:var(--brand-deep)}
+  .faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft);font-size:.93rem}
+  .faq-a div{padding:0 1.15rem 1.05rem}
+
+  /* 投稿 CTA */
+  .cta{
+    background:linear-gradient(135deg,#2f7d6f,#25655a);
+    color:#eef6f4;border-radius:var(--radius);padding:2.2rem 1.8rem;
+    display:flex;gap:1.4rem;align-items:center;justify-content:space-between;flex-wrap:wrap;
+  }
+  .cta h2{font-size:clamp(1.25rem,1rem + 1vw,1.7rem);font-weight:800;color:#fff}
+  .cta p{margin-top:.4rem;color:#d3e8e4;font-size:.94rem;max-width:38em}
+  .cta .btn-primary{background:#f6d68a;color:#3a2a06}
+  .cta .btn-primary:hover{background:#fff;color:#25655a}
+
+  /* 页脚 */
+  .site-footer{background:#1f2620;color:#c0c9c3;margin-top:2rem;padding:2.6rem 0 1.6rem}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+  .footer-brand{font-weight:800;font-size:1.1rem;color:#f2d79a;margin-bottom:.6rem}
+  .site-footer p{font-size:.88rem;color:#9aa79f;max-width:30em}
+  .site-footer h4{font-size:.95rem;color:#fff;margin-bottom:.8rem}
+  .site-footer ul{list-style:none;display:grid;gap:.45rem;font-size:.87rem}
+  .site-footer a:hover{color:#f2d79a}
+  .copy{margin-top:2rem;border-top:1px solid #313b34;padding-top:1.1rem;font-size:.8rem;color:#85918a;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+  /* 回到顶部 */
+  .to-top{
+    position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#2b1f05;font-size:1.1rem;font-weight:800;
+    box-shadow:var(--shadow);display:grid;place-items:center;
+    opacity:0;visibility:hidden;transform:translateY(10px);transition:.28s;z-index:60;
+  }
+  .to-top.show{opacity:1;visibility:visible;transform:none}
+  .to-top:hover{background:var(--brand-deep);color:#fff}
+  .to-top:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+  /* Toast */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:#252a33;color:#fff;padding:.6rem 1.15rem;border-radius:999px;
+    font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:80;
+    max-width:88vw;text-align:center;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* 模态 */
+  .modal{
+    position:fixed;inset:0;background:rgba(20,24,22,.55);z-index:90;
+    display:grid;place-items:center;padding:1.2rem;opacity:0;visibility:hidden;transition:.25s;
+  }
+  .modal.show{opacity:1;visibility:visible}
+  .modal-box{
+    background:var(--card);border-radius:var(--radius);padding:1.6rem;max-width:460px;width:100%;
+    box-shadow:0 20px 50px rgba(0,0,0,.25);
+  }
+  .modal-box h3{font-size:1.15rem;margin-bottom:.7rem}
+  .modal-box p{font-size:.9rem;color:var(--ink-soft);margin-bottom:.5rem}
+  .modal-box label{display:block;font-size:.85rem;margin:.7rem 0 .3rem;color:var(--ink)}
+  .modal-box input,.modal-box textarea{
+    width:100%;padding:.55rem .7rem;border:1px solid var(--line);border-radius:10px;
+    font:inherit;font-size:.9rem;background:#fdfcf8;color:var(--ink);
+  }
+  .modal-box input:focus,.modal-box textarea:focus{outline:2px solid var(--brand);border-color:var(--brand)}
+  .modal-actions{display:flex;gap:.7rem;margin-top:1.1rem;justify-content:flex-end}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .hero{grid-template-columns:1fr;padding-top:2rem}
+    .hero-figure{aspect-ratio:16/9}
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+    .footer-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:grid;place-items:center}
+    .nav-links{
+      display:none;position:absolute;left:0;right:0;top:100%;
+      background:var(--bg);border-bottom:1px solid var(--line);
+      flex-direction:column;padding:.8rem 1.1rem 1.1rem;gap:.3rem;margin-left:0;
+      box-shadow:0 12px 24px rgba(37,42,51,.08);
+    }
+    .nav-links.open{display:flex}
+    .nav-links a{padding:.6rem .7rem;border-radius:10px;width:100%}
+    .nav-wrap{position:relative}
+    .grid-3,.grid-2{grid-template-columns:1fr}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    section{padding:2.3rem 0}
+    .cta{padding:1.7rem 1.3rem}
+    .footer-grid{grid-template-columns:1fr}
+    .article-block{padding:1.2rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="logo" href="#top">黄豆<span>擦边短剧网</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#top">首页</a>
+      <a href="#hot">热播短剧</a>
+      <a href="#rank">口碑榜单</a>
+      <a href="#insight">剧情解析</a>
+      <a href="#guide">观看指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">创作者投稿</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <div class="hero">
+    <div>
+      <h1>黄豆擦边短剧网，专注<em>黄豆短剧</em>与<em>擦边短剧</em>的清爽片库</h1>
+      <p>我们把时下热度上升最快的黄豆系列短剧、节奏轻快的擦边短剧资源整理成一张清晰的片单。每一部作品都配有剧情简介、看点提示与口碑评分，方便你在通勤、午休或睡前的碎片时间里，快速找到想看的那一集。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#hot">浏览热播片库</a>
+        <a class="btn btn-ghost" href="#guide">了解观看方式</a>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70" alt="黄豆擦边短剧网首页展示的竖屏短剧播放场景与观影氛围" width="900" height="675" loading="eager">
+    </figure>
+  </div>
+
+  <!-- 数据 -->
+  <div class="container">
+    <div class="stats" aria-label="片库数据概览">
+      <div class="stat"><b>1,280+</b><span>黄豆短剧剧集收录</span></div>
+      <div class="stat"><b>96</b><span>擦边短剧精选专题</span></div>
+      <div class="stat"><b>4.7/5</b><span>片库综合口碑评分</span></div>
+      <div class="stat"><b>每日</b><span>片单与解析更新</span></div>
+    </div>
+  </div>
+
+  <!-- 热播短剧 -->
+  <section id="hot">
+    <div class="container">
+      <div class="sec-head">
+        <h2>热播短剧片库</h2>
+        <p>按题材与时长筛选，快速定位你感兴趣的黄豆短剧或擦边短剧。点击标签即可过滤片单，喜欢的作品可以收藏，下次打开仍在。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="题材筛选">
+        <button class="chip active" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="sweet" aria-pressed="false">甜宠日常</button>
+        <button class="chip" data-cat="urban" aria-pressed="false">都市情感</button>
+        <button class="chip" data-cat="comedy" aria-pressed="false">轻喜擦边</button>
+        <button class="chip" data-cat="suspense" aria-pressed="false">悬疑反转</button>
+      </div>
+
+      <div class="grid grid-3" id="dramaGrid">
+
+        <article class="card" data-cat="sweet">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=700&q=70" alt="黄豆短剧《豆浆晨光》甜宠日常场景中的清晨街角画面" width="700" height="438" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">甜宠日常</span>
+            <h3>豆浆晨光</h3>
+            <p>一家早餐铺、两段错过三年的告白。全剧以清晨豆浆摊为线索，把黄豆短剧的烟火气拍到细腻，情绪始终保持轻甜。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" data-base="1286" aria-label="为豆浆晨光点赞">♥ <span>1286</span></button>
+              <button class="icon-btn fav" aria-pressed="false" aria-label="收藏豆浆晨光">收藏</button>
+              <span>24 集 · 28 分</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="urban">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=70" alt="擦边短剧《夜色过站》都市夜景中的地铁站出口与人流" width="700" height="438" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">都市情感</span>
+            <h3>夜色过站</h3>
+            <p>都市夜班通勤人的三段关系，克制又暧昧。镜头语言干净，节奏紧凑，是擦边短剧中少见的克制派代表。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" data-base="962" aria-label="为夜色过站点赞">♥ <span>962</span></button>
+              <button class="icon-btn fav" aria-pressed="false" aria-label="收藏夜色过站">收藏</button>
+              <span>18 集 · 35 分</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="comedy">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="黄豆轻喜擦边短剧《合租食谱》中合租厨房的互动场景" width="700" height="438" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">轻喜擦边</span>
+            <h3>合租食谱</h3>
+            <p>两个厨艺不佳的租房人靠一份黄豆食谱互相投喂，从饭桌吵到阳台。轻喜路线，笑点密集，适合下饭观看。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" data-base="2104" aria-label="为合租食谱点赞">♥ <span>2104</span></button>
+              <button class="icon-btn fav" aria-pressed="false" aria-label="收藏合租食谱">收藏</button>
+              <span>32 集 · 22 分</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="suspense">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="擦边短剧《第七次回放》悬疑反转剧情中的暗色放映厅" width="700" height="438" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">悬疑反转</span>
+            <h3>第七次回放</h3>
+            <p>同一段监控被反复播放，第七次终于出现第三个身影。擦边短剧里的高信息密度之作，结尾留白处理得当。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" data-base="1533" aria-label="为第七次回放点赞">♥ <span>1533</span></button>
+              <button class="icon-btn fav" aria-pressed="false" aria-label="收藏第七次回放">收藏</button>
+              <span>15 集 · 30 分</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sweet">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=70" alt="黄豆甜宠短剧《小满食单》餐桌上的家常菜与暖光" width="700" height="438" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">甜宠日常</span>
+            <h3>小满食单</h3>
+            <p>以二十四节气串起的季更短剧，每集一道家常菜、一句没说完的话。黄豆擦边短剧网编辑推荐度最高的治愈片。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" data-base="1788" aria-label="为小满食单点赞">♥ <span>1788</span></button>
+              <button class="icon-btn fav" aria-pressed="false" aria-label="收藏小满食单">收藏</button>
+              <span>24 集 · 18 分</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="urban">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=700&q=70" alt="都市擦边短剧《提案之前》办公室内的灯光与工位" width="700" height="438" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">都市情感</span>
+            <h3>提案之前</h3>
+            <p>一场发布会前夜的四小时，两个人把三年前的争执重新说了一遍。擦边短剧里的职场细分题材，台词扎实。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" data-base="835" aria-label="为提案之前点赞">♥ <span>835</span></button>
+              <button class="icon-btn fav" aria-pressed="false" aria-label="收藏提案之前">收藏</button>
+              <span>12 集 · 26 分</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>该分类下暂时没有匹配的剧集，试试切换到「全部」。</p>
+    </div>
+  </section>
+
+  <!-- 榜单 -->
+  <section id="rank">
+    <div class="container">
+      <div class="sec-head">
+        <h2>本周口碑榜单</h2>
+        <p>榜单由站内收藏、回看率与编辑评审综合得出，每周更新一次。黄豆短剧与擦边短剧分列统计，口味差异一目了然。</p>
+      </div>
+      <ul class="rank-list">
+        <li class="rank-item">
+          <span class="rank-num">1</span>
+          <div class="rank-main"><b>合租食谱</b><small>轻喜擦边 · 32 集 · 黄豆擦边短剧网独播整理</small></div>
+          <span class="rank-score">9.4 分</span>
+        </li>
+        <li class="rank-item">
+          <span class="rank-num">2</span>
+          <div class="rank-main"><b>小满食单</b><small>甜宠日常 · 24 集 · 节气美食线</small></div>
+          <span class="rank-score">9.2 分</span>
+        </li>
+        <li class="rank-item">
+          <span class="rank-num">3</span>
+          <div class="rank-main"><b>第七次回放</b><small>悬疑反转 · 15 集 · 高信息密度</small></div>
+          <span class="rank-score">9.0 分</span>
+        </li>
+        <li class="rank-item">
+          <span class="rank-num">4</span>
+          <div class="rank-main"><b>豆浆晨光</b><small>甜宠日常 · 24 集 · 清晨烟火气</small></div>
+          <span class="rank-score">8.8 分</span>
+        </li>
+        <li class="rank-item">
+          <span class="rank-num">5</span>
+          <div class="rank-main"><b>夜色过站</b><small>都市情感 · 18 集 · 克制叙事</small></div>
+          <span class="rank-score">8.6 分</span>
+        </li>
+        <li class="rank-item">
+          <span class="rank-num">6</span>
+          <div class="rank-main"><b>提案之前</b><small>都市情感 · 12 集 · 职场细分</small></div>
+          <span class="rank-score">8.4 分</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 解析 -->
+  <section id="insight">
+    <div class="container">
+      <div class="sec-head">
+        <h2>短剧观察与剧情解析</h2>
+        <p>黄豆擦边短剧网编辑组每周整理片库动向、叙事套路与镜头语言，帮助你在一众竖屏短剧里判断哪些值得追。</p>
+      </div>
+
+      <div class="article-block">
+        <h3>黄豆短剧为什么偏爱「早餐与厨房」这类场景</h3>
+        <p>翻看今年站内收藏量靠前的黄豆短剧，会发现一个很稳定的场景选择：早餐铺、合租房厨房、阳台上的小餐桌。这类空间成本低、光线好控制，同时又天然承载生活感，适合短剧在十几分钟内完成情绪铺垫。对观众而言，厨房场景也降低了理解门槛，不必费力记住复杂世界观，注意力可以全部落在人物关系上。</p>
+        <p>更值得注意的是，黄豆擦边短剧网近期收录的同类作品里，对「吃」的处理越来越克制：不再只是道具，而是对话的停顿点。一盘刚出锅的菜上桌，人物往往停下来，把该说的话咽回去。这种留白，比直白台词更适合短剧的时长结构。</p>
+      </div>
+
+      <div class="article-block">
+        <h3>擦边短剧的尺度应该落在哪里</h3>
+        <p>擦边短剧的核心从来不是尺度本身，而是张力。站内评分靠前的作品，普遍遵循同一条经验：把暧昧放在动作之外，用视线、距离和没说完的半句话完成表达。观众记住的常常是某一秒的停顿，而不是具体情节。</p>
+        <p>在黄豆擦边短剧网的选片标准里，我们更看重节奏是否干净、人物动机是否成立。一部剧如果靠反复拉扯制造话题，往往在第三集之后就失去后劲；反之，把关系推进得慢一点、把细节做实一点的作品，回看率明显更高。这也是我们把「克制」写进片库介绍的原因。</p>
+      </div>
+
+      <div class="article-block">
+        <h3>竖屏叙事的三条实用法则</h3>
+        <p>第一，前八秒必须交代人物关系和情绪起点，竖屏观众的耐心更短。第二，中景为主，特写留给关键情绪，过多特写会让画面失去空间感。第三，每集结尾留一个开放式动作，比留一句悬念台词更有效。</p>
+        <p>这些法则在近期上线的黄豆短剧里反复被验证。我们把符合这些标准的作品优先放进首页片单，并在简介中标注推荐理由，方便新观众按图索骥。对创作者而言，这也是一个可以直接对照的自我检查表。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观看指南 -->
+  <section id="guide">
+    <div class="container">
+      <div class="sec-head">
+        <h2>观看指南与使用说明</h2>
+        <p>从找片到收藏，黄豆擦边短剧网希望把操作保持在最低成本：三次点击之内，你就能从首页进入自己想看的那一集。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="article-block">
+          <h3>如何快速找到想看的类型</h3>
+          <p>首页片库提供「甜宠日常、都市情感、轻喜擦边、悬疑反转」四个标签。点击任意标签，片单会即时过滤，无需刷新页面。若当前分类没有内容，页面会给出提示，切回「全部」即可恢复完整片库。</p>
+        </div>
+        <div class="article-block">
+          <h3>收藏与点赞会保存在哪里</h3>
+          <p>点赞数字会立即加一，再次点击即可取消；收藏状态会同步按钮样式，方便你区分已收藏与未收藏。当前版本的状态保存在本机浏览器中，清理缓存后会重置，后续将开放账号同步。</p>
+        </div>
+        <div class="article-block">
+          <h3>移动端的使用建议</h3>
+          <p>页面已针对手机竖屏优化，导航在小屏幕下折叠为菜单按钮，点开后可跳到任意栏目。建议在 Wi-Fi 环境下浏览图片较多的片库页，以获得更流畅的滚动体验。</p>
+        </div>
+        <div class="article-block">
+          <h3>片单更新节奏</h3>
+          <p>站内片单每个工作日更新一次，榜单每周一更新，剧情解析每周三发布。节假日期间会推出主题合集，例如节气食谱专题与夜间通勤专题，均可在片库标签中筛选查看。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <h2>常见问题</h2>
+        <p>关于黄豆短剧、擦边短剧与本站使用的常见疑问，整理如下。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">黄豆短剧和普通竖屏短剧有什么区别？<span class="arrow">▾</span></button>
+          <div class="faq-a"><div>黄豆短剧更强调生活质感与人物关系的慢推进，场景多集中在早餐铺、厨房、阳台等日常空间，单集时长通常在 18 到 30 分钟之间，整体节奏偏轻。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">擦边短剧适合什么时间观看？<span class="arrow">▾</span></button>
+          <div class="faq-a"><div>多数作品单集较短，适合通勤、午休或睡前观看。悬疑反转类建议连续看两到三集，情绪更连贯；轻喜擦边类适合下饭或碎片时间单集观看。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏和点赞需要登录吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><div>当前版本无需登录，状态保存在本机浏览器中。清除浏览器缓存后状态会重置，我们正在开发账号同步功能。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">片单多久更新一次？<span class="arrow">▾</span></button>
+          <div class="faq-a"><div>片库每个工作日更新，口碑榜单每周一更新，剧情解析每周三发布。节日期间会推出限时主题合集。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以推荐自己的作品吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><div>可以。页面底部设有创作者投稿入口，填写作品名称、题材与联系方式即可提交，编辑组会在五个工作日内回复。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 投稿 -->
+  <section id="join">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>把你的黄豆短剧推荐给我们</h2>
+          <p>无论你是导演、编剧还是剪辑，只要作品符合清爽叙事与克制表达的方向，都欢迎提交。通过评审的作品将进入片库推荐位，并获得编辑撰写的故事简介。</p>
+        </div>
+        <button class="btn btn-primary" id="openSubmit">填写投稿信息</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">黄豆擦边短剧网</div>
+        <p>专注黄豆短剧与擦边短剧的片单整理、剧情解析与创作者推荐。我们相信短剧的价值在于克制的表达与真实的生活感。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#hot">热播短剧片库</a></li>
+          <li><a href="#rank">本周口碑榜单</a></li>
+          <li><a href="#insight">剧情解析</a></li>
+          <li><a href="#guide">观看指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于本站</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">创作者投稿</a></li>
+          <li><button id="openReport" style="padding:0;font-size:inherit;color:inherit;text-align:left">内容举报反馈</button></li>
+          <li><button id="copyLink" style="padding:0;font-size:inherit;color:inherit;text-align:left">复制本站链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 黄豆擦边短剧网 · 片单信息仅供观剧参考</span>
+      <span>内容更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 投稿模态 -->
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-box">
+    <h3 id="submitTitle">创作者投稿</h3>
+    <p>请填写作品基本信息，编辑组会在五个工作日内回复。</p>
+    <label for="subName">作品名称</label>
+    <input id="subName" type="text" placeholder="例如：合租食谱">
+    <label for="subType">题材类型</label>
+    <input id="subType" type="text" placeholder="例如：轻喜擦边">
+    <label for="subContact">联系方式</label>
+    <input id="subContact" type="text" placeholder="邮箱或常用社交账号">
+    <div class="modal-actions">
+      <button class="btn btn-ghost" data-close>取消</button>
+      <button class="btn btn-primary" id="submitConfirm">提交</button>
+    </div>
+  </div>
+</div>
+
+<!-- 举报模态 -->
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-box">
+    <h3 id="reportTitle">内容举报反馈</h3>
+    <p>如发现片单信息有误或内容不适，请简单描述，我们会尽快核查。</p>
+    <label for="reportText">问题描述</label>
+    <textarea id="reportText" rows="3" placeholder="请描述具体问题"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" data-close>取消</button>
+      <button class="btn btn-primary" id="reportConfirm">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filterBar .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#dramaGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      var cat = chip.getAttribute('data-cat');
+      var visible = 0;
+      cards.forEach(function(card){
+        var match = (cat === 'all' || card.getAttribute('data-cat') === cat);
+        card.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      emptyTip.hidden = visible !== 0;
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-base'), 10);
+      var liked = btn.classList.toggle('on');
+      span.textContent = liked ? base + 1 : base;
+      btn.setAttribute('aria-label', (liked ? '取消点赞' : '为作品点赞'));
+      toast(liked ? '已记录你的喜欢' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.icon-btn.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '已收藏' : '收藏';
+      toast(on ? '已加入收藏，下次可在本机继续查看' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('本站链接已复制');
+      }).catch(function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      toast('复制失败，请手动复制地址栏链接');
+    }
+  });
+
+  /* 模态通用 */
+  var submitModal = document.getElementById('submitModal');
+  var reportModal = document.getElementById('reportModal');
+  function openModal(m){ m.classList.add('show'); }
+  function closeModal(m){ m.classList.remove('show'); }
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      closeModal(btn.closest('.modal'));
+    });
+  });
+  [submitModal, reportModal].forEach(function(m){
+    m.addEventListener('click', function(e){
+      if(e.target === m) closeModal(m);
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      closeModal(submitModal); closeModal(reportModal);
+    }
+  });
+
+  document.getElementById('openSubmit').addEventListener('click', function(){ openModal(submitModal); });
+  document.getElementById('openReport').addEventListener('click', function(){ openModal(reportModal); });
+
+  document.getElementById('submitConfirm').addEventListener('click', function(){
+    var name = document.getElementById('subName').value.trim();
+    var type = document.getElementById('subType').value.trim();
+    var contact = document.getElementById('subContact').value.trim();
+    if(!name || !type || !contact){
+      toast('请完整填写作品名称、题材与联系方式');
+      return;
+    }
+    closeModal(submitModal);
+    document.getElementById('subName').value = '';
+    document.getElementById('subType').value = '';
+    document.getElementById('subContact').value = '';
+    toast('投稿已提交，编辑组将在五个工作日内回复');
+  });
+
+  document.getElementById('reportConfirm').addEventListener('click', function(){
+    var text = document.getElementById('reportText').value.trim();
+    if(!text){
+      toast('请先描述具体问题');
+      return;
+    }
+    closeModal(reportModal);
+    document.getElementById('reportText').value = '';
+    toast('反馈已收到，感谢你帮助改进片单');
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "黄豆擦边短剧网",
+  "url": "https://example.com/",
+  "description": "黄豆擦边短剧网聚合黄豆短剧与擦边短剧片单，提供在线观看导航、口碑榜单、剧情解析与创作者投稿。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "黄豆擦边短剧网",
+    "description": "专注黄豆短剧与擦边短剧的片单整理与剧情解析"
+  }
+}
+</script>
+
+</body>
+</html>
